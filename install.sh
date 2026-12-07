@@ -1,8 +1,8 @@
 #!/bin/sh
 set -eu
-VERSION='1.0.4'
+VERSION='1.0.5'
 BASE='https://raw.githubusercontent.com/opesboy/TiviSport/main'
-SHA256='db7ce4914f13f0448947974f9a077d65337d0bc3745cb404d349c78810b66951'
+SHA256='d9d0b806562b45e6d26e709c54b21e54d600bdbfd5156796c0580ded54a8e9b8'
 if command -v opkg >/dev/null 2>&1; then
     EXT=ipk
 elif command -v dpkg >/dev/null 2>&1; then
@@ -20,7 +20,8 @@ else
 fi
 printf '%s  %s\n' "$SHA256" "$DIR/$FILE" | sha256sum -c -
 if [ "$EXT" = ipk ]; then
-    opkg install "$DIR/$FILE"
+    # --force-downgrade: boxes that have a newer test build (e.g. 1.0.11) still get this release
+    opkg install --force-downgrade "$DIR/$FILE"
 else
     dpkg -i "$DIR/$FILE"
 fi
