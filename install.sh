@@ -1,8 +1,8 @@
 #!/bin/sh
 set -eu
-VERSION='1.0.7'
+VERSION='1.0.8'
 BASE='https://raw.githubusercontent.com/opesboy/TiviSport/main'
-SHA256='830e2cf4be09632362f6562f11a1e765de74589078e0e29ecd93f33724e8a628'
+SHA256='11be078f3e0eb6092d8a2dfed86b2ce8d8d596eaa722e11340947b2967ab401d'
 if command -v opkg >/dev/null 2>&1; then
     EXT=ipk
 elif command -v dpkg >/dev/null 2>&1; then
