@@ -1,9 +1,12 @@
 #!/bin/sh
 set -eu
-VERSION='1.0.9'
+VERSION='1.0.10'
 BASE='https://raw.githubusercontent.com/opesboy/TiviSport/main'
-SHA256='ee107684e8f5d0d030441b5fdbf7261ef6d1b20c4f9cbb702b0f5673e1ba081c'
-if command -v opkg >/dev/null 2>&1; then
+SHA256='8d5652d4c75b0e0ab91b76ba3c5dff132aa299a0b26fefd646df27b2d73b82a1'
+# DreamOS is a dpkg/apt system; its "opkg" (when present) is only an apt wrapper that refuses .ipk
+if command -v dpkg >/dev/null 2>&1 && [ -f /var/lib/dpkg/status ] && [ ! -f /var/lib/opkg/status ]; then
+    EXT=deb
+elif command -v opkg >/dev/null 2>&1; then
     EXT=ipk
 elif command -v dpkg >/dev/null 2>&1; then
     EXT=deb
@@ -23,6 +26,6 @@ if [ "$EXT" = ipk ]; then
     # --force-downgrade: boxes that have a newer test build (e.g. 1.0.11) still get this release
     opkg install --force-downgrade "$DIR/$FILE"
 else
-    dpkg -i "$DIR/$FILE"
+    dpkg -i "$DIR/$FILE" || apt-get -f -y install
 fi
 echo "TiviSport $VERSION installed. Restart Enigma2 GUI."
