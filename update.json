@@ -1,11 +1,11 @@
 {
   "name": "TiviSport",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "package": "enigma2-plugin-extensions-tivisport",
-  "url": "https://raw.githubusercontent.com/opesboy/TiviSport/main/TiviSport_1.0.8_all.ipk",
-  "ipk": "https://raw.githubusercontent.com/opesboy/TiviSport/main/TiviSport_1.0.8_all.ipk",
-  "deb": "https://raw.githubusercontent.com/opesboy/TiviSport/main/TiviSport_1.0.8_all.deb",
-  "sha256": "11be078f3e0eb6092d8a2dfed86b2ce8d8d596eaa722e11340947b2967ab401d",
-  "sha256_ipk": "11be078f3e0eb6092d8a2dfed86b2ce8d8d596eaa722e11340947b2967ab401d",
-  "sha256_deb": "11be078f3e0eb6092d8a2dfed86b2ce8d8d596eaa722e11340947b2967ab401d"
+  "url": "https://raw.githubusercontent.com/opesboy/TiviSport/main/TiviSport_1.0.9_all.ipk",
+  "ipk": "https://raw.githubusercontent.com/opesboy/TiviSport/main/TiviSport_1.0.9_all.ipk",
+  "deb": "https://raw.githubusercontent.com/opesboy/TiviSport/main/TiviSport_1.0.9_all.deb",
+  "sha256": "ee107684e8f5d0d030441b5fdbf7261ef6d1b20c4f9cbb702b0f5673e1ba081c",
+  "sha256_ipk": "ee107684e8f5d0d030441b5fdbf7261ef6d1b20c4f9cbb702b0f5673e1ba081c",
+  "sha256_deb": "ee107684e8f5d0d030441b5fdbf7261ef6d1b20c4f9cbb702b0f5673e1ba081c"
 }
