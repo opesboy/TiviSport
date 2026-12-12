@@ -1,8 +1,8 @@
 #!/bin/sh
 set -eu
-VERSION='1.0.12'
+VERSION='1.0.13'
 BASE='https://raw.githubusercontent.com/opesboy/TiviSport/main'
-SHA256='16557cb6b4258d0af7433ba199eb8e0d77b78a4863ea60241ed8434e84c91332'
+SHA256='80e3bc4ff9acc0cdccda6bacabeb5835c796f2111cb71f7a44e317f538d7eb54'
 # DreamOS is a dpkg/apt system; its "opkg" (when present) is only an apt wrapper that refuses .ipk
 if command -v dpkg >/dev/null 2>&1 && [ -f /var/lib/dpkg/status ] && [ ! -f /var/lib/opkg/status ]; then
     EXT=deb
